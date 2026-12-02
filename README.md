@@ -28,6 +28,18 @@ A planner that puts my tasks, projects, habits, and calendar in one place and sy
 
 [Try it here](https://my-aurea-planner.vercel.app/)
 
+**[Word Jagger](https://github.com/angelynes/Word-Jagger)** (web game) 
+
+A Boggle-style word game I made so my long-distance friends and I can play together, each on our own phone or laptop. Start a room, share the 4-letter code, and play. 
+
+[Play it here](https://word-jagger.netlify.app) 
+
+**[Coding Dictionary](https://github.com/angelynes/Coding-Dictionary)** (study site)
+
+My own searchable dictionary of everything I've learned in Python and SQL, organized by topic. The code examples run right on the page, so I can test and tweak them while I study. 
+
+[Browse it here](https://the-coding-dictionary.vercel.app)
+
 ## 🛠 Tools I Use 
 
 SQL, Python, R, Excel, Power Query, Tableau  
@@ -41,4 +53,5 @@ Also some C++, MATLAB, HTML/CSS, and Figma
 ## 📫 Connect With Me
 I'd love to connect, especially if your team is hiring! 
 
-[LinkedIn](https://www.linkedin.com/in/angelyne-susanto/) • [angelynesusanto@gmail.com](mailto:angelynesusanto@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/angelyne-susanto/) • 
+[angelynesusanto@gmail.com](mailto:angelynesusanto@gmail.com)
