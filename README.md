@@ -1,8 +1,8 @@
 # Hi, I'm Angelyne 👋
 
-I'm a recent UCLA graduate with a B.S. in Statistics and Data Science, interested in data analytics, business analytics, and operations.
+I'm a recent UCLA graduate with a B.S. in Statistics and Data Science, and I'm looking for my first full-time role in data analytics, business analytics, or operations. 
 
-My background combines technical analysis with hands-on business experience. I enjoy using data to understand real business problems, improve workflows, and support better decisions.
+I like taking messy data and figuring out what it's actually telling us, then turning that into something people can use to make decisions. Outside of work, I build small tools for problems I run into myself, from planning my days to playing word games with friends who live far away. 
 
 ## 💼 What I've Built at Work 
 
@@ -10,13 +10,16 @@ As a founding data analyst, most of what I build is internal, so I can't share t
 
 **Sales & Demand Dashboard** 
 
-A dashboard the team uses to plan purchasing. It forecasts weekly demand for top products, tracks profit, and keeps a simple customer CRM so we can see who our regulars are and who hasn't come back in a while.  
+A self-serve dashboard the owner uses every day on phone and laptop. It forecasts weekly demand for about 2,100 products (12% more accurate than a simple baseline), turns that into order targets that cut waste by 23%, and shows sales vs. last year, stock levels, product margins, and which customers to follow up with. 
+*Python, PostgreSQL, Streamlit, demand forecasting, RFM segmentation*
 
-*R, SQL, time-series forecasting, customer segmentation*
+**Data Pipeline**
+
+Hourly syncs from the store's point-of-sale system into a PostgreSQL database, with a cleaning step that merges 2,453 messy item names into one clean product list. 
 
 **Payroll Calculation App**
 
-A tool that calculates employee wages automatically, replacing a manual process that took hours every pay period and was easy to get wrong. 
+Replaced paper timesheets. It calculates wages automatically, including allowances, punctuality bonuses, overtime, and cash advances, and keeps an audit log with a live Google Sheets backup. 
 
 I'm happy to walk through how I built either of these in an interview! 
 
@@ -24,21 +27,15 @@ I'm happy to walk through how I built either of these in an interview!
 
 **[Aurea](https://github.com/angelynes/Aurea)** (web app)  
 
-A planner that puts my tasks, projects, habits, and calendar in one place and syncs between my laptop and phone. I designed it, built it with AI-assisted coding, and have been improving it based on my own daily use. 
-
-[Try it here](https://my-aurea-planner.vercel.app/)
+A planner that puts my tasks, projects, habits, and calendar in one place and syncs between my laptop and phone. I designed it, built it with AI-assisted coding, and have been improving it based on my own daily use. [Try it here](https://my-aurea-planner.vercel.app/)
 
 **[Word Jagger](https://github.com/angelynes/Word-Jagger)** (web game) 
 
-A Boggle-style word game I made so my long-distance friends and I can play together, each on our own phone or laptop. Start a room, share the 4-letter code, and play. 
-
-[Play it here](https://word-jagger.netlify.app) 
+A Boggle-style word game I made so my long-distance friends and I can play together, each on our own phone or laptop. Start a room, share the 4-letter code, and play. [Play it here](https://word-jagger.netlify.app) 
 
 **[Coding Dictionary](https://github.com/angelynes/Coding-Dictionary)** (study site)
 
-My own searchable dictionary of everything I've learned in Python and SQL, organized by topic. The code examples run right on the page, so I can test and tweak them while I study. 
-
-[Browse it here](https://the-coding-dictionary.vercel.app)
+My own searchable dictionary of everything I've learned in Python and SQL, organized by topic. The code examples run right on the page, so I can test and tweak them while I study. [Browse it here](https://the-coding-dictionary.vercel.app)
 
 ## 🛠 Tools I Use 
 
