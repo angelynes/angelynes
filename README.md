@@ -29,6 +29,10 @@ I'm happy to walk through how I built either of these in an interview!
 
 A planner that puts my tasks, projects, habits, and calendar in one place and syncs between my laptop and phone. I designed it, built it with AI-assisted coding, and have been improving it based on my own daily use. [Try it here](https://my-aurea-planner.vercel.app/)
 
+**[College Planner](https://github.com/angelynes/college-planner)** (web app) 
+
+I built this for a friend at UC San Diego who couldn't plan his classes across quarters on the school's website. Upload a degree audit, and it turns it into a 4-year plan, checking every course against prerequisites for 1,600+ classes. [Try it here](https://ucsd-college-planner.netlify.app) 
+
 **[Word Jagger](https://github.com/angelynes/Word-Jagger)** (web game) 
 
 A Boggle-style word game I made so my long-distance friends and I can play together, each on our own phone or laptop. Start a room, share the 4-letter code, and play. [Play it here](https://word-jagger.netlify.app) 
@@ -39,13 +43,17 @@ My own searchable dictionary of everything I've learned in Python and SQL, organ
 
 ## 🛠 Tools I Use 
 
-SQL, Python, R, Excel, Power Query, Tableau  
+SQL (PostgreSQL), Python (pandas, NumPy), R, Excel, Power Query, Tableau, Streamlit
 
-Also some C++, MATLAB, HTML/CSS, and Figma 
+Also Git/GitHub, Google Sheets, Figma, and some C++ and MATLAB 
 
 ## 🎓 Education
 
 **University of California, Los Angeles**: B.S. Statistics and Data Science 
+
+**Diablo Valley College**: A.D.T. Economics and Mathematics 
+
+🏆 ASA DataFest 2026 Top 15 Finalists (UCLA) • GDSC Viking Hacks 2023 Best Beginner Hack 
 
 ## 📫 Connect With Me
 I'd love to connect, especially if your team is hiring! 
